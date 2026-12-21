@@ -1,0 +1,8 @@
+build/
+*.exe
+*.o
+*.obj
+*.zip
+.vscode/
+__pycache__/
+*.pyc

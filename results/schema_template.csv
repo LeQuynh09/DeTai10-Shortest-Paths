@@ -1,0 +1,4 @@
+algorithm,problem_scope,dataset,graph_type,V,E,runs,mean_time_ms,std_time_ms,mean_basic_ops,mean_relax_updates,has_negative_cycle
+Floyd-Warshall,APSP,V050_01_sparse.txt,sparse,50,125,5,0.0000,0.0000,0.0,0.0,false
+Dijkstra-APSP,APSP,V050_01_sparse.txt,sparse,50,125,5,0.0000,0.0000,0.0,0.0,false
+Bellman-Ford,SSSP,V050_01_sparse.txt,sparse,50,125,5,0.0000,0.0000,0.0,0.0,false
